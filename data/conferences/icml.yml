@@ -5,12 +5,23 @@
     ccf: A
     core: A*
   dblp: icml
-  confs: []
+  confs:
+  - year: 2027
+    id: icml27
+    link: https://icml.cc/Conferences/2027
+    timeline:
+    - abstract_deadline: '2027-01-14 23:59:59'
+      deadline: '2027-01-22 23:59:59'
+      url: https://icml.cc/Conferences/2027/CallForPapers
+    timezone: AoE
+    date: July 31 - August 6, 2027
+    place: Riocentro, Rio de Janeiro, Brazil
   isens:
     tier: 3
-    tags: [ml]
+    tags:
+    - ml
     group: ai
     scrape:
       url: https://icml.cc/
       templates:
-        - https://icml.cc/Conferences/{year}
+      - https://icml.cc/Conferences/{year}

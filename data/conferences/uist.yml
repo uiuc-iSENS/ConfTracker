@@ -5,11 +5,22 @@
     ccf: A
     core: A*
   dblp: uist
-  confs: []
+  confs:
+  - year: 2027
+    id: uist27
+    link: https://uist.acm.org/
+    timeline:
+    - abstract_deadline: '2027-03-31 17:00:00'
+      deadline: '2027-04-07 17:00:00'
+    timezone: UTC+2
+    date: October 26-29, 2027
+    place: Vienna, Austria
   isens:
     tier: 2
-    tags: [hci, sensing]
+    tags:
+    - hci
+    - sensing
     scrape:
       url: https://uist.acm.org/
       templates:
-        - https://uist.acm.org/{year}/
+      - https://uist.acm.org/{year}/

@@ -5,12 +5,28 @@
     ccf: A
     core: A*
   dblp: iccv
-  confs: []
+  confs:
+  - year: 2027
+    id: iccv27
+    link: https://iccv.thecvf.com/Conferences/2027
+    timeline:
+    - deadline: '2027-02-17 23:59:59'
+      comment: Workshop proposals
+      track: Workshop
+      url: https://iccv.thecvf.com/Conferences/2027/CallForWorkshops
+    - deadline: '2027-07-15 23:59:59'
+      comment: Demo submissions
+      track: Demo
+      url: https://iccv.thecvf.com/Conferences/2027/CallForDemos
+    timezone: AoE
+    date: October 3-7, 2027
+    place: TBD
   isens:
     tier: 3
-    tags: [cv]
+    tags:
+    - cv
     group: ai
     scrape:
       url: https://iccv.thecvf.com/
       templates:
-        - https://iccv.thecvf.com/Conferences/{year}
+      - https://iccv.thecvf.com/Conferences/{year}

@@ -8,11 +8,10 @@
   confs:
   - year: 2027
     id: ieee vr27
-    link: https://ieeevr.org/2027/
+    link: https://ieeevr.org/2027/contribute/papers/
     timeline:
     - abstract_deadline: '2026-08-24 23:59:59'
       deadline: '2026-08-31 23:59:59'
-      comment: TVCG + conference papers
       url: https://new.precisionconference.com/vr27a
     timezone: AoE
     date: February 27 – March 3, 2027
