@@ -16,7 +16,7 @@
       comment: Technical Papers
       url: https://s2027.siggraph.org/program/technical-papers/
     - deadline: '2027-01-19 23:59:59'
-      comment: Long and Short Art Papers
+      comment: Long and short art papers
       track: Art Papers
       url: https://s2027.siggraph.org/program/art-papers/
     - deadline: '2027-02-02 23:59:59'
@@ -50,12 +50,10 @@
       track: Spatial Storytelling
       url: https://s2027.siggraph.org/program/spatial-storytelling/
     - deadline: '2027-02-23 23:59:59'
-      comment: Immersive Pavilion
-      track: Demo
+      track: Immersive Pavilion
       url: https://s2027.siggraph.org/program/immersive-pavilion/
     - deadline: '2027-02-23 23:59:59'
-      comment: Emerging Technologies
-      track: Demo
+      track: Emerging Technologies
       url: https://s2027.siggraph.org/program/emerging-technologies/
     - deadline: '2027-02-23 23:59:59'
       track: Games
@@ -72,18 +70,19 @@
       track: Workshop
       url: https://s2027.siggraph.org/program/technical-workshops/
     - deadline: '2027-02-23 23:59:59'
+      comment: Immersive Pavilion
+      track: Demo
+      url: https://s2027.siggraph.org/program/immersive-pavilion/
+    - deadline: '2027-02-23 23:59:59'
+      comment: Emerging Technologies
+      track: Demo
+      url: https://s2027.siggraph.org/program/emerging-technologies/
+    - deadline: '2027-02-23 23:59:59'
       track: Courses
       url: https://s2027.siggraph.org/program/courses/
     - deadline: '2027-02-23 23:59:59'
       track: Real-Time Live!
       url: https://s2027.siggraph.org/program/real-time-live/
-    - deadline: '2027-02-23 23:59:59'
-      track: Immersive Pavilion
-      url: https://s2027.siggraph.org/program/immersive-pavilion/
-    - deadline: '2027-02-23 23:59:59'
-      comment: Emerging Technologies
-      track: Emerging Technologies
-      url: https://s2027.siggraph.org/program/emerging-technologies/
     timezone: AoE
     date: 8-12 August 2027
     place: Anaheim, California, USA (Anaheim Convention Center)
