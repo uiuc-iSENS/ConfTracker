@@ -37,6 +37,14 @@ if git remote get-url origin &>/dev/null; then
     || echo "warning: pull failed; continuing with the local checkout"
 fi
 
+# Is the extraction backend's login still alive? An expired `claude` OAuth
+# session fails every extraction while the run still exits 0, commits and
+# publishes -- the failure mode that went unnoticed for 47 days in Oct-Dec
+# 2026. Non-fatal on purpose: a dead login is worth mailing about, but the
+# build and push below still need to run so the site keeps serving the data
+# already on record.
+python -m scraper.authcheck || echo "warning: extraction login check failed; see the alert mail"
+
 # Arguments pass through to the scraper, so the weekly cron entry can add
 # --deep (follow every linked workshop to its own site) without a second
 # script that would drift out of sync with this one.
