@@ -14,9 +14,8 @@
       comment: Extended deadline
       url: https://ieee-dyspan.org/call-papers
     - deadline: '2027-01-15 23:59:59'
-      comment: Poster and Demo abstracts
-      track: Poster/Demo
-      url: https://ieee-dyspan.org/authors/call-posters-and-demos
+      comment: Posters and Demos
+      track: Poster
     timezone: AoE
     date: 17-20 May 2027
     place: Ottawa (Kanata), Canada

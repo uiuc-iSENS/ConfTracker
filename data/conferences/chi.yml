@@ -11,10 +11,10 @@
     link: https://chi2027.acm.org/
     timeline:
     - deadline: '2026-09-10 23:59:59'
-      comment: Initial submission
+      comment: Papers (initial submission)
       url: https://chi2027.acm.org/authors/papers/
     - deadline: '2026-12-03 23:59:59'
-      comment: Resubmission
+      comment: Papers resubmission
       url: https://chi2027.acm.org/authors/papers/
     - deadline: '2027-01-21 23:59:59'
       track: Poster
@@ -31,7 +31,7 @@
       track: Workshop
       url: https://chi2027.acm.org/authors/workshops/
     - deadline: '2026-10-01 23:59:59'
-      comment: Meet-Up proposals
+      comment: Meet-up proposals
       track: Meet-Up
       url: https://chi2027.acm.org/authors/meet-ups/
     - deadline: '2027-01-21 23:59:59'
@@ -48,12 +48,16 @@
       comment: Digital Experience Competition
       track: Competition
       url: https://chi2027.acm.org/digital-experience-competition/
+    - deadline: '2027-02-11 23:59:59'
+      comment: Participant papers (approx.)
+      track: Workshop
+      url: https://chi2027.acm.org/authors/workshops/
     - deadline: '2027-01-21 23:59:59'
       comment: SMP Dissertation Roundtable
       track: Doctoral Forum
       url: https://chi2027.acm.org/authors/student-mentoring-program-dissertation-research-roundtable/
     timezone: AoE
-    date: 10-14 May, 2027
+    date: May 10-14, 2027
     place: Pittsburgh, USA
   isens:
     tier: 2

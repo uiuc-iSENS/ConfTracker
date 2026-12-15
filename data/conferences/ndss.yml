@@ -8,13 +8,12 @@
   confs:
   - year: 2027
     id: ndss27
-    link: https://www.ndss-symposium.org/ndss2027/
+    link: https://www.ndss-symposium.org/ndss2027/submissions/call-for-papers/
     timeline:
     - deadline: '2026-05-06 23:59:59'
       comment: Summer cycle
     - deadline: '2026-08-19 23:59:59'
       comment: Fall cycle
-      url: https://ndss27-fall.hotcrp.com/
     timezone: AoE
     date: TBD
     place: TBD
