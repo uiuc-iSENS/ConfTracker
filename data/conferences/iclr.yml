@@ -8,11 +8,11 @@
   confs:
   - year: 2027
     id: iclr27
-    link: https://iclr.cc/Conferences/2027/index.html
+    link: https://iclr.cc/Conferences/2027/CallForPapers
     timeline:
     - abstract_deadline: '2026-09-18 23:59:59'
       deadline: '2026-09-25 23:59:59'
-      url: https://iclr.cc/Conferences/2027/CallForPapers
+      url: https://iclr.cc/Conferences/2027/Dates
     - deadline: '2027-02-01 23:59:59'
       comment: Suggested workshop papers
       track: Workshop

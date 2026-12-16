@@ -11,7 +11,7 @@
     link: https://chi2027.acm.org/
     timeline:
     - deadline: '2026-09-10 23:59:59'
-      comment: Papers
+      comment: Papers (first round)
       url: https://chi2027.acm.org/authors/papers/
     - deadline: '2026-12-03 23:59:59'
       comment: Papers resubmission
@@ -49,6 +49,10 @@
       comment: Digital Experience Competition
       track: Competition
       url: https://chi2027.acm.org/digital-experience-competition/
+    - deadline: '2027-02-11 23:59:59'
+      comment: Participant submissions (approx.)
+      track: Workshop
+      url: https://chi2027.acm.org/authors/workshops/
     - deadline: '2027-01-21 23:59:59'
       comment: 'SMP: Dissertation Research Roundtable'
       track: Doctoral Forum
