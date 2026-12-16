@@ -11,7 +11,7 @@
     link: https://chi2027.acm.org/
     timeline:
     - deadline: '2026-09-10 23:59:59'
-      comment: Papers submission
+      comment: Papers
       url: https://chi2027.acm.org/authors/papers/
     - deadline: '2026-12-03 23:59:59'
       comment: Papers resubmission
@@ -39,22 +39,19 @@
       url: https://chi2027.acm.org/authors/student-research-competition/
     - deadline: '2027-01-21 23:59:59'
       comment: 'SMP: Dissertation Research Roundtable'
-      track: Doctoral Forum
+      track: Doctoral
       url: https://chi2027.acm.org/authors/student-mentoring-program-dissertation-research-roundtable/
     - deadline: '2027-01-14 23:59:59'
-      track: Journals
+      comment: Journals
+      track: Journal
       url: https://chi2027.acm.org/authors/journals/
     - deadline: '2026-12-04 23:59:59'
       comment: Digital Experience Competition
       track: Competition
       url: https://chi2027.acm.org/digital-experience-competition/
-    - deadline: '2027-02-11 23:59:59'
-      comment: Participant submissions (approx.)
-      track: Workshop
-      url: https://chi2027.acm.org/authors/workshops/
     - deadline: '2027-01-21 23:59:59'
       comment: 'SMP: Dissertation Research Roundtable'
-      track: Doctoral
+      track: Doctoral Forum
       url: https://chi2027.acm.org/authors/student-mentoring-program-dissertation-research-roundtable/
     timezone: AoE
     date: May 10-14, 2027

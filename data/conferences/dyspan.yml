@@ -12,22 +12,28 @@
     timeline:
     - deadline: '2026-12-21 23:59:59'
       comment: Extended deadline
-      url: https://ieee-dyspan.org/call-papers
     - deadline: '2026-12-21 23:59:59'
-      comment: Workshop/tutorial proposals
+      comment: Workshop/tutorial proposals (extended)
       track: Workshop
+      url: https://ieee-dyspan.org/authors/call-workshops-and-tutorial-proposals
     - deadline: '2027-02-14 23:59:59'
-      comment: Workshop papers
+      comment: Workshop/tutorial papers
       track: Workshop
+      url: https://ieee-dyspan.org/authors/call-workshops-and-tutorial-proposals
     - deadline: '2027-01-15 23:59:59'
-      comment: Posters and demos abstract
+      comment: Posters and demos (abstract)
       track: Poster
+      url: https://ieee-dyspan.org/authors/call-posters-and-demos
     - deadline: '2027-01-08 23:59:59'
       comment: Panel proposals
       track: Panel
+      url: https://ieee-dyspan.org/authors/call-panel-proposals
+    - deadline: '2027-02-14 23:59:59'
+      comment: Workshop papers
+      track: Workshop
     timezone: AoE
     date: 17-20 May 2027
-    place: Ottawa (Kanata), Canada
+    place: Ottawa, Canada
   isens:
     tier: 3
     tags:

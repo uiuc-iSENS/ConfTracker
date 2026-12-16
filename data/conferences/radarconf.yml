@@ -11,8 +11,8 @@
     link: https://radarconf2027.org/
     timeline:
     - deadline: '2026-11-30 23:59:59'
-      comment: Hard deadline (extended)
-      url: https://edas.info/N35163
+      comment: Extended hard deadline
+      url: https://radarconf2027.org/call-for-papers/
     - deadline: '2026-10-31 23:59:59'
       comment: Special session proposals
       track: Special Session
