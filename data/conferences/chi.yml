@@ -16,26 +16,12 @@
     - deadline: '2026-12-03 23:59:59'
       comment: Papers resubmission (revise & resubmit)
       url: https://chi2027.acm.org/authors/papers/
-    - deadline: '2026-10-01 23:59:59'
-      comment: Workshop organizer proposals
-      track: Workshop
-      url: https://chi2027.acm.org/authors/workshops/
-    - deadline: '2026-10-01 23:59:59'
-      comment: Meet-up organizer proposals
-      track: Meet-Up
-      url: https://chi2027.acm.org/authors/meet-ups/
-    - deadline: '2026-11-19 23:59:59'
-      track: Panel
-      url: https://chi2027.acm.org/authors/panels/
-    - deadline: '2026-12-04 23:59:59'
-      comment: Digital Experience Competition
-      track: Competition
-      url: https://chi2027.acm.org/digital-experience-competition/
     - deadline: '2027-01-14 23:59:59'
       comment: Journals
-      track: Journal
+      track: Journals
       url: https://chi2027.acm.org/authors/journals/
     - deadline: '2027-01-21 23:59:59'
+      comment: Posters
       track: Poster
       url: https://chi2027.acm.org/authors/posters/
     - deadline: '2027-01-21 23:59:59'
@@ -48,11 +34,31 @@
       url: https://chi2027.acm.org/authors/student-research-competition/
     - deadline: '2027-01-21 23:59:59'
       comment: 'SMP: Dissertation Research Roundtable'
-      track: Doctoral
+      track: Doctoral Forum
       url: https://chi2027.acm.org/authors/student-mentoring-program-dissertation-research-roundtable/
+    - deadline: '2026-11-19 23:59:59'
+      comment: Panels
+      track: Panel
+      url: https://chi2027.acm.org/authors/panels/
+    - deadline: '2026-10-01 23:59:59'
+      comment: Workshop organizer proposals
+      track: Workshop
+      url: https://chi2027.acm.org/authors/workshops/
+    - deadline: '2026-10-01 23:59:59'
+      comment: Meet-Up organizer proposals
+      track: Meet-Up
+      url: https://chi2027.acm.org/authors/meet-ups/
+    - deadline: '2026-12-04 23:59:59'
+      comment: Digital Experience Competition
+      track: Competition
+      url: https://chi2027.acm.org/digital-experience-competition/
+    - deadline: '2027-02-11 23:59:59'
+      comment: Participant papers (approx.)
+      track: Workshop
+      url: https://chi2027.acm.org/authors/workshops/
     - deadline: '2027-01-21 23:59:59'
       comment: 'SMP: Dissertation Research Roundtable'
-      track: Doctoral Forum
+      track: Doctoral
       url: https://chi2027.acm.org/authors/student-mentoring-program-dissertation-research-roundtable/
     timezone: AoE
     date: May 10-14, 2027
