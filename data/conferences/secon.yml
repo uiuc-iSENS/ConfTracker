@@ -14,6 +14,14 @@
     - deadline: '2026-12-22 23:59:59'
       comment: Extended deadline
       url: https://edas.info/N35491
+    - deadline: '2026-12-11 23:59:59'
+      comment: Special session proposals
+      track: Special Session
+      url: https://ieee-secon.org/call-for-papers/call-tutorial-proposals
+    - deadline: '2026-12-07 23:59:59'
+      comment: Workshop proposals
+      track: Workshop
+      url: https://ieee-secon.org/call-for-papers/call-workshop-proposals
     timezone: AoE
     date: 5 - 7 May 2027
     place: Lisbon, Portugal
