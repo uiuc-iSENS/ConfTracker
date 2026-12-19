@@ -12,7 +12,9 @@
     timeline:
     - deadline: '2026-12-21 23:59:59'
       comment: Extended deadline
-      url: https://ieee-dyspan.org/call-papers
+    - deadline: '2027-01-15 23:59:59'
+      comment: Posters and Demos
+      track: Poster
     - deadline: '2026-12-21 23:59:59'
       comment: Workshop/tutorial proposals
       track: Workshop
@@ -21,10 +23,6 @@
       comment: Workshop papers
       track: Workshop
       url: https://ieee-dyspan.org/authors/call-workshops-and-tutorial-proposals
-    - abstract_deadline: '2027-01-15 23:59:59'
-      comment: Posters and demos
-      track: Poster
-      url: https://ieee-dyspan.org/authors/call-posters-and-demos
     - deadline: '2027-01-08 23:59:59'
       comment: Panel proposals
       track: Panel
@@ -34,7 +32,7 @@
       track: Workshop
     timezone: AoE
     date: May 17-20, 2027
-    place: Brookstreet Hotel, Kanata (Ottawa), Canada
+    place: Ottawa (Kanata), Canada
   isens:
     tier: 3
     tags:

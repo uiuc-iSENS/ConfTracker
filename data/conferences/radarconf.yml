@@ -21,10 +21,6 @@
       comment: Workshop/Tutorial proposals
       track: Workshop
       url: https://radarconf2027.org/call-for-workshop/
-    - deadline: '2026-10-31 23:59:59'
-      comment: Workshop/Tutorial proposals
-      track: Tutorial
-      url: https://radarconf2027.org/call-for-tutorials/
     - deadline: '2026-12-31 23:59:59'
       comment: Industry & Demo Track
       track: Demo

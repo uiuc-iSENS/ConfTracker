@@ -11,8 +11,12 @@
     link: https://2027.ieeeigarss.org/
     timeline:
     - deadline: '2027-01-11 23:59:59'
-      comment: Papers/abstracts submission
+      comment: Papers/abstracts
       url: https://2027.ieeeigarss.org/papers.php
+    - deadline: '2026-11-03 23:59:59'
+      comment: Tutorial proposals
+      track: Tutorial
+      url: https://2027.ieeeigarss.org/tutorial_proposals.php
     - deadline: '2027-01-11 23:59:59'
       comment: Student Paper Competition
       track: Student Paper
