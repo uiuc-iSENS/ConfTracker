@@ -12,12 +12,10 @@
     timeline:
     - abstract_deadline: '2026-12-17 23:59:59'
       deadline: '2026-12-17 23:59:59'
-      comment: Winter deadline (extended)
-      url: https://ewsn.org/call-for-papers
+      comment: Winter round (extended)
     - abstract_deadline: '2027-03-18 23:59:59'
       deadline: '2027-03-25 23:59:59'
-      comment: Spring deadline
-      url: https://ewsn.org/call-for-papers
+      comment: Spring round
     timezone: AoE
     date: 27-30 September 2027
     place: Thessaloniki, Greece

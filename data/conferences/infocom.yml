@@ -13,7 +13,6 @@
     timeline:
     - abstract_deadline: '2026-07-24 23:59:59'
       deadline: '2026-07-31 23:59:59'
-      url: https://www.ieee-infocom.org/call-papers
     - deadline: '2027-01-08 23:59:00'
       comment: Two-page demo or poster
       track: Demo/Poster
