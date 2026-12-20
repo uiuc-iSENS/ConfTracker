@@ -8,13 +8,15 @@
   confs:
   - year: 2027
     id: ieee rfid27
-    link: https://2027.ieee-rfid.org/authors/
+    link: https://2027.ieee-rfid.org/
     timeline:
     - deadline: '2027-01-14 23:59:59'
       comment: Option A (conference paper)
+      url: https://2027.ieee-rfid.org/authors/
     - deadline: '2026-12-21 23:59:59'
-      comment: Option B (JRFID special issue)
+      comment: Option B (IEEE JRFID)
       track: Journal
+      url: https://2027.ieee-rfid.org/authors/
     - deadline: '2027-04-08 23:59:59'
       comment: Poster abstracts
       track: Poster
@@ -25,7 +27,7 @@
       comment: Special session proposals
       track: Special Session
     - deadline: '2026-12-21 23:59:59'
-      comment: Option B (IEEE JRFID)
+      comment: Option B (JRFID special issue)
       track: Journal
     - deadline: '2026-12-21 23:59:59'
       comment: 'Option B: IEEE JRFID special issue'
