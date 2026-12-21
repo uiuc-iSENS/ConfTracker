@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:10:16+00:00",
+  "generated_at": "2026-12-21T07:10:23+00:00",
   "conferences": [
     {
       "title": "AAAI",
@@ -19,18 +19,11 @@
             {
               "abstract_deadline": "2026-07-21 23:59:59",
               "deadline": "2026-07-28 23:59:59",
-              "comment": "Main Technical Track",
               "url": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/"
-            },
-            {
-              "deadline": "2026-11-20 23:59:59",
-              "comment": "Papers due to organizers",
-              "track": "Workshop",
-              "url": "https://aaai.org/conference/aaai/aaai-27/aaai-27-workshop-program/"
             }
           ],
-          "timezone": "AoE",
-          "date": "2027-02-16",
+          "timezone": "UTC-12",
+          "date": "February 16-23, 2027",
           "place": "Montréal, Canada"
         }
       ],
@@ -149,12 +142,12 @@
           "link": "https://cdc2027.ieeecss.org/",
           "timeline": [
             {
-              "deadline": "2027-03-31 23:59:59",
-              "comment": "CDC only submissions"
-            },
-            {
               "deadline": "2027-03-17 23:59:59",
               "comment": "L-CSS + CDC submissions"
+            },
+            {
+              "deadline": "2027-03-31 23:59:59",
+              "comment": "CDC-only submissions"
             },
             {
               "deadline": "2027-03-24 23:59:59",
@@ -185,7 +178,7 @@
           ],
           "timezone": "AoE",
           "date": "December 14-17, 2027",
-          "place": "Lisboa, Portugal"
+          "place": "Lisbon, Portugal"
         }
       ],
       "isens": {
@@ -236,6 +229,7 @@
             },
             {
               "deadline": "2026-11-19 23:59:59",
+              "comment": "Panels",
               "track": "Panel",
               "url": "https://chi2027.acm.org/authors/panels/"
             },
@@ -253,6 +247,7 @@
             },
             {
               "deadline": "2027-01-21 23:59:59",
+              "comment": "Posters",
               "track": "Poster",
               "url": "https://chi2027.acm.org/authors/posters/"
             },
@@ -264,6 +259,7 @@
             },
             {
               "deadline": "2027-01-21 23:59:59",
+              "comment": "Student Research Competition",
               "track": "SRC",
               "url": "https://chi2027.acm.org/authors/student-research-competition/"
             },
@@ -274,10 +270,9 @@
               "url": "https://chi2027.acm.org/authors/student-mentoring-program-dissertation-research-roundtable/"
             },
             {
-              "deadline": "2027-02-11 23:59:59",
-              "comment": "Participant papers (approx.)",
-              "track": "Workshop",
-              "url": "https://chi2027.acm.org/authors/workshops/"
+              "deadline": "2026-10-01 23:59:59",
+              "comment": "Workshop proposals",
+              "track": "Workshop"
             },
             {
               "deadline": "2027-01-21 23:59:59",
@@ -442,14 +437,12 @@
             {
               "abstract_deadline": "2026-11-27 23:59:59",
               "deadline": "2026-12-04 23:59:59",
-              "comment": "December Cycle",
-              "url": "https://conferences.sigcomm.org/co-next/2027/#!/cfp"
+              "comment": "December Cycle"
             },
             {
               "abstract_deadline": "2027-05-28 23:59:59",
               "deadline": "2027-06-04 23:59:59",
-              "comment": "June Cycle",
-              "url": "https://conferences.sigcomm.org/co-next/2027/#!/cfp"
+              "comment": "June Cycle"
             }
           ],
           "timezone": "AoE",
@@ -488,7 +481,7 @@
             {
               "abstract_deadline": "2026-11-10 23:59:59",
               "deadline": "2026-11-16 23:59:59",
-              "url": "https://openreview.net/group?id=thecvf.com/CVPR/2027/Conference"
+              "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers"
             }
           ],
           "timezone": "AoE",
@@ -533,7 +526,8 @@
             {
               "deadline": "2027-01-15 23:59:59",
               "comment": "Posters and Demos",
-              "track": "Poster"
+              "track": "Poster",
+              "url": "https://ieee-dyspan.org/authors/call-posters-and-demos"
             },
             {
               "deadline": "2026-12-21 23:59:59",
@@ -560,8 +554,8 @@
             }
           ],
           "timezone": "AoE",
-          "date": "17-20 May 2027",
-          "place": "Ottawa (Kanata), Canada"
+          "date": "May 17-20, 2027",
+          "place": "Brookstreet Hotel, Kanata (Ottawa), ON, Canada"
         }
       ],
       "isens": {
@@ -596,14 +590,12 @@
             {
               "abstract_deadline": "2026-12-17 23:59:59",
               "deadline": "2026-12-17 23:59:59",
-              "comment": "Winter deadline",
-              "url": "https://ewsn.org/call-for-papers"
+              "comment": "Winter deadline (extended)"
             },
             {
               "abstract_deadline": "2027-03-18 23:59:59",
               "deadline": "2027-03-25 23:59:59",
-              "comment": "Spring deadline",
-              "url": "https://ewsn.org/call-for-papers"
+              "comment": "Spring deadline"
             }
           ],
           "timezone": "AoE",
@@ -787,8 +779,7 @@
           "link": "https://icc2027.ieee-icc.org/",
           "timeline": [
             {
-              "deadline": "2026-10-02 23:59:59",
-              "comment": "Call for Technical Papers"
+              "deadline": "2026-10-02 23:59:59"
             }
           ],
           "timezone": "AoE",
@@ -921,7 +912,7 @@
             {
               "abstract_deadline": "2027-01-14 23:59:59",
               "deadline": "2027-01-22 23:59:59",
-              "url": "https://icml.cc/Conferences/2027/CallForPapers"
+              "url": "https://icml.cc/Conferences/2027/Dates"
             }
           ],
           "timezone": "AoE",
@@ -1135,7 +1126,6 @@
           "timeline": [
             {
               "deadline": "2027-01-11 23:59:59",
-              "comment": "Papers/abstracts/RPA requests",
               "url": "https://2027.ieeeigarss.org/papers.php"
             },
             {
@@ -1151,8 +1141,8 @@
             }
           ],
           "timezone": "AoE",
-          "date": "11 - 16 July 2027",
-          "place": "Reykjavík, Iceland (Harpa Concert Hall & Conference Centre)"
+          "date": "11-16 July 2027",
+          "place": "Reykjavík, Iceland"
         }
       ],
       "isens": {
@@ -1353,9 +1343,10 @@
           "link": "https://www.sigmobile.org/mobicom/2027/",
           "timeline": [
             {
-              "abstract_deadline": "2026-08-26 23:59:00",
-              "deadline": "2026-09-02 23:59:00",
-              "comment": "Summer deadlines"
+              "abstract_deadline": "2026-08-26 23:59:59",
+              "deadline": "2026-09-02 23:59:59",
+              "comment": "Summer deadlines",
+              "url": "https://www.sigmobile.org/mobicom/2027/cfp.html"
             }
           ],
           "timezone": "AoE",
@@ -1446,13 +1437,13 @@
           "link": "https://www.sigmobile.org/mobisys/2027/",
           "timeline": [
             {
-              "abstract_deadline": "2026-11-27 23:59:00",
-              "deadline": "2026-12-04 23:59:00",
+              "abstract_deadline": "2026-11-27 23:59:59",
+              "deadline": "2026-12-04 23:59:59",
               "url": "https://www.sigmobile.org/mobisys/2027/call_for_papers/"
             }
           ],
           "timezone": "AoE",
-          "date": "June 21 - 25, 2027",
+          "date": "June 21-25, 2027",
           "place": "Ho Chi Minh City, Vietnam"
         }
       ],
@@ -1566,11 +1557,11 @@
         {
           "year": 2027,
           "id": "nines27",
-          "link": "https://2027.nines-conference.org/",
+          "link": "https://nines-conference.org/",
           "timeline": [
             {
               "deadline": "2026-08-06 23:59:59",
-              "url": "https://2027.nines-conference.org/cfp.html"
+              "url": "https://nines-conference.org/cfp.html"
             }
           ],
           "timezone": "AoE",
@@ -1692,17 +1683,26 @@
           "timeline": [
             {
               "deadline": "2026-11-30 23:59:59",
-              "comment": "Extended hard deadline"
+              "comment": "Extended hard deadline (orig. Oct 31)",
+              "url": "https://radarconf2027.org/call-for-papers/"
             },
             {
               "deadline": "2026-10-31 23:59:59",
               "comment": "Special session proposals",
-              "track": "Special Session"
+              "track": "Special Session",
+              "url": "https://radarconf2027.org/call-for-special-sessions/"
             },
             {
               "deadline": "2026-10-31 23:59:59",
               "comment": "Workshop/Tutorial proposals",
-              "track": "Workshop"
+              "track": "Workshop",
+              "url": "https://radarconf2027.org/call-for-workshop/"
+            },
+            {
+              "deadline": "2026-10-31 23:59:59",
+              "comment": "Workshop/Tutorial proposals",
+              "track": "Tutorial",
+              "url": "https://radarconf2027.org/call-for-tutorials/"
             },
             {
               "deadline": "2026-12-31 23:59:59",
@@ -1753,13 +1753,13 @@
             },
             {
               "deadline": "2026-12-11 23:59:59",
-              "comment": "Special session proposals",
+              "comment": "Proposal deadline",
               "track": "Special Session",
               "url": "https://ieee-secon.org/call-for-papers/call-tutorial-proposals"
             },
             {
               "deadline": "2026-12-07 23:59:59",
-              "comment": "Workshop proposals",
+              "comment": "Proposal deadline",
               "track": "Workshop",
               "url": "https://ieee-secon.org/call-for-papers/call-workshop-proposals"
             }
@@ -1794,30 +1794,22 @@
         {
           "year": 2027,
           "id": "sensys27",
-          "link": "https://sensys.acm.org/2027/",
+          "link": "https://sensys.acm.org/2027/cfp.html",
           "timeline": [
             {
               "abstract_deadline": "2026-05-29 23:59:59",
               "deadline": "2026-06-05 23:59:59",
-              "comment": "1st deadline",
-              "url": "https://sensys27.hotcrp.com/"
+              "comment": "First deadline"
             },
             {
               "abstract_deadline": "2026-10-29 23:59:59",
               "deadline": "2026-11-05 23:59:59",
-              "comment": "2nd deadline",
-              "url": "https://sensys27nov.hotcrp.com/"
-            },
-            {
-              "deadline": "2026-12-01 23:59:59",
-              "comment": "Artifact submission",
-              "track": "Artifact",
-              "url": "https://sensys27ae.hotcrp.com/"
+              "comment": "Second deadline"
             }
           ],
           "timezone": "AoE",
-          "date": "May 17-20, 2027",
-          "place": "Boulder, CO, USA"
+          "date": "TBD",
+          "place": "TBD"
         }
       ],
       "isens": {
@@ -1852,7 +1844,6 @@
           "timeline": [
             {
               "deadline": "2027-02-02 23:59:59",
-              "comment": "Main Conference Paper Submission",
               "url": "https://conferences.sigcomm.org/sigcomm/2027/submission/"
             }
           ],
@@ -1896,13 +1887,8 @@
               "url": "https://s2027.siggraph.org/program/technical-papers/"
             },
             {
-              "deadline": "2027-01-29 23:59:59",
-              "comment": "Technical Papers upload",
-              "url": "https://s2027.siggraph.org/program/technical-papers/"
-            },
-            {
               "deadline": "2027-01-19 23:59:59",
-              "comment": "Long and Short",
+              "comment": "Long and Short Art Papers",
               "track": "Art Papers",
               "url": "https://s2027.siggraph.org/program/art-papers/"
             },
@@ -1957,13 +1943,13 @@
             {
               "deadline": "2027-02-23 23:59:59",
               "comment": "Spatial Storytelling",
-              "track": "Spatial Storytelling",
+              "track": "Demo",
               "url": "https://s2027.siggraph.org/program/spatial-storytelling/"
             },
             {
               "deadline": "2027-02-23 23:59:59",
               "comment": "Immersive Pavilion",
-              "track": "Immersive Pavilion",
+              "track": "Demo",
               "url": "https://s2027.siggraph.org/program/immersive-pavilion/"
             },
             {
@@ -1998,14 +1984,20 @@
             },
             {
               "deadline": "2027-02-23 23:59:59",
-              "track": "Real-Time Live!",
-              "url": "https://s2027.siggraph.org/program/real-time-live/"
+              "comment": "Spatial Storytelling",
+              "track": "Spatial Storytelling",
+              "url": "https://s2027.siggraph.org/program/spatial-storytelling/"
             },
             {
               "deadline": "2027-02-23 23:59:59",
               "comment": "Immersive Pavilion",
-              "track": "Demo",
+              "track": "Immersive Pavilion",
               "url": "https://s2027.siggraph.org/program/immersive-pavilion/"
+            },
+            {
+              "deadline": "2027-02-23 23:59:59",
+              "track": "Real-Time Live!",
+              "url": "https://s2027.siggraph.org/program/real-time-live/"
             },
             {
               "deadline": "2027-02-23 23:59:59",
@@ -2016,17 +2008,11 @@
               "deadline": "2027-02-23 23:59:59",
               "track": "Emerging Technologies",
               "url": "https://s2027.siggraph.org/program/emerging-technologies/"
-            },
-            {
-              "deadline": "2027-02-23 23:59:59",
-              "comment": "Spatial Storytelling",
-              "track": "Demo",
-              "url": "https://s2027.siggraph.org/program/spatial-storytelling/"
             }
           ],
           "timezone": "AoE",
-          "date": "8-12 August 2027",
-          "place": "Anaheim, California, USA"
+          "date": "8–12 August 2027",
+          "place": "Anaheim, California, USA (Anaheim Convention Center)"
         }
       ],
       "isens": {
@@ -2234,17 +2220,20 @@
           "timeline": [
             {
               "deadline": "2026-11-09 23:59:59",
-              "comment": "Firm deadline"
+              "comment": "Firm deadline",
+              "url": "https://wcnc2027.ieee-wcnc.org/authors/call-papers"
             },
             {
               "deadline": "2026-11-30 23:59:59",
               "comment": "Workshop papers",
-              "track": "Workshop"
+              "track": "Workshop",
+              "url": "https://wcnc2027.ieee-wcnc.org/authors/call-workshop-papers"
             },
             {
               "deadline": "2026-11-30 23:59:59",
               "comment": "Tutorial proposals",
-              "track": "Tutorial"
+              "track": "Tutorial",
+              "url": "https://wcnc2027.ieee-wcnc.org/authors/call-tutorial-proposals"
             },
             {
               "deadline": "2026-11-30 23:59:59",
@@ -2254,7 +2243,7 @@
             },
             {
               "deadline": "2026-11-30 23:59:59",
-              "comment": "WS02 AI, ML, Quantum for Sustainable Wireless",
+              "comment": "WS02 AI, ML & Quantum for Sustainable Wireless",
               "track": "Workshop",
               "url": "https://edas.info/newPaper.php?c=34673&track=140124"
             },
@@ -2295,7 +2284,7 @@
             }
           ],
           "timezone": "AoE",
-          "date": "5-8 April 2027",
+          "date": "5 - 8 April 2027",
           "place": "Panama City, Panama"
         }
       ],

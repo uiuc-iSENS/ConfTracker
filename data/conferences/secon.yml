@@ -15,11 +15,11 @@
       comment: Extended deadline
       url: https://edas.info/N35491
     - deadline: '2026-12-11 23:59:59'
-      comment: Special session proposals
+      comment: Proposal deadline
       track: Special Session
       url: https://ieee-secon.org/call-for-papers/call-tutorial-proposals
     - deadline: '2026-12-07 23:59:59'
-      comment: Workshop proposals
+      comment: Proposal deadline
       track: Workshop
       url: https://ieee-secon.org/call-for-papers/call-workshop-proposals
     timezone: AoE
