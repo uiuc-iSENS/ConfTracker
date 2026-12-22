@@ -11,18 +11,21 @@
     link: https://chi2027.acm.org/
     timeline:
     - deadline: '2026-09-10 23:59:59'
-      comment: Papers
+      comment: Papers (passed)
+      url: https://chi2027.acm.org/authors/papers/
+    - deadline: '2026-12-03 23:59:59'
+      comment: Papers resubmission (passed)
       url: https://chi2027.acm.org/authors/papers/
     - deadline: '2026-10-01 23:59:59'
-      comment: Workshop proposals
+      comment: Workshop proposals (passed)
       track: Workshop
       url: https://chi2027.acm.org/authors/workshops/
     - deadline: '2026-10-01 23:59:59'
-      comment: Meet-Up proposals
+      comment: Meet-up proposals (passed)
       track: Meet-Up
       url: https://chi2027.acm.org/authors/meet-ups/
     - deadline: '2026-11-19 23:59:59'
-      comment: Panels
+      comment: Panels (passed)
       track: Panel
       url: https://chi2027.acm.org/authors/panels/
     - deadline: '2026-12-04 23:59:59'
@@ -49,6 +52,10 @@
       comment: 'SMP: Dissertation Research Roundtable'
       track: Doctoral Forum
       url: https://chi2027.acm.org/authors/student-mentoring-program-dissertation-research-roundtable/
+    - deadline: '2027-02-11 23:59:59'
+      comment: Participant papers (approx.)
+      track: Workshop
+      url: https://chi2027.acm.org/authors/workshops/accepted-workshops/
     - deadline: '2027-01-21 23:59:59'
       comment: 'SMP: Dissertation Research Roundtable'
       track: Doctoral

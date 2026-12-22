@@ -12,6 +12,7 @@
     timeline:
     - abstract_deadline: '2027-03-31 17:00:00'
       deadline: '2027-04-07 17:00:00'
+      comment: Papers
     timezone: UTC+2
     date: October 26-29, 2027
     place: Vienna, Austria
