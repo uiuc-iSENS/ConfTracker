@@ -16,7 +16,7 @@
       comment: Technical Papers
       url: https://s2027.siggraph.org/program/technical-papers/
     - deadline: '2027-01-19 23:59:59'
-      comment: Long and Short Art Papers
+      comment: Long and Short
       track: Art Papers
       url: https://s2027.siggraph.org/program/art-papers/
     - deadline: '2027-02-02 23:59:59'
@@ -24,29 +24,54 @@
       track: Workshop
       url: https://s2027.siggraph.org/program/technical-workshops/
     - deadline: '2027-02-02 23:59:59'
-      comment: Art Gallery
       track: Art Gallery
       url: https://s2027.siggraph.org/program/art-gallery/
     - deadline: '2027-02-23 23:59:59'
-      comment: Talks
       track: Talks
       url: https://s2027.siggraph.org/program/talks/
     - deadline: '2027-02-23 23:59:59'
-      comment: Production Sessions
       track: Production Sessions
       url: https://s2027.siggraph.org/program/production-sessions/
     - deadline: '2027-02-23 23:59:59'
-      comment: Panels
       track: Panels
       url: https://s2027.siggraph.org/program/panels/
+    - deadline: '2027-02-23 23:59:59'
+      track: Courses
+      url: https://s2027.siggraph.org/program/courses/
+    - deadline: '2027-02-23 23:59:59'
+      track: Educator's Forum
+      url: https://s2027.siggraph.org/program/educators-forum/
+    - deadline: '2027-02-23 23:59:59'
+      track: Real-Time Live!
+      url: https://s2027.siggraph.org/program/real-time-live/
+    - deadline: '2027-02-23 23:59:59'
+      track: Spatial Storytelling
+      url: https://s2027.siggraph.org/program/spatial-storytelling/
+    - deadline: '2027-02-23 23:59:59'
+      track: Immersive Pavilion
+      url: https://s2027.siggraph.org/program/immersive-pavilion/
+    - deadline: '2027-02-23 23:59:59'
+      comment: Emerging Technologies
+      track: Demo
+      url: https://s2027.siggraph.org/program/emerging-technologies/
+    - deadline: '2027-02-23 23:59:59'
+      track: Games
+      url: https://s2027.siggraph.org/program/games/
+    - deadline: '2027-03-23 23:59:59'
+      track: Computer Animation Festival
+      url: https://s2027.siggraph.org/program/computer-animation-festival/
+    - deadline: '2027-02-02 22:00:00'
+      comment: Workshop proposals
+      track: Workshop
+      url: https://s2027.siggraph.org/program/technical-workshops/
+    - deadline: '2027-04-13 22:00:00'
+      comment: Workshop Sketches
+      track: Workshop
+      url: https://s2027.siggraph.org/program/technical-workshops/
     - deadline: '2027-02-23 23:59:59'
       comment: Courses
       track: Tutorial
       url: https://s2027.siggraph.org/program/courses/
-    - deadline: '2027-02-23 23:59:59'
-      comment: Educator's Forum
-      track: Educator's Forum
-      url: https://s2027.siggraph.org/program/educators-forum/
     - deadline: '2027-02-23 23:59:59'
       comment: Real-Time Live!
       track: Demo
@@ -60,43 +85,11 @@
       track: Demo
       url: https://s2027.siggraph.org/program/immersive-pavilion/
     - deadline: '2027-02-23 23:59:59'
-      comment: Emerging Technologies
-      track: Demo
-      url: https://s2027.siggraph.org/program/emerging-technologies/
-    - deadline: '2027-02-23 23:59:59'
-      comment: Games
-      track: Games
-      url: https://s2027.siggraph.org/program/games/
-    - deadline: '2027-03-23 23:59:59'
-      comment: Computer Animation Festival
-      track: Computer Animation Festival
-      url: https://s2027.siggraph.org/program/computer-animation-festival/
-    - deadline: '2027-02-02 22:00:00'
-      comment: Workshop proposals
-      track: Workshop
-      url: https://s2027.siggraph.org/program/technical-workshops/
-    - deadline: '2027-04-13 22:00:00'
-      comment: Workshop Sketches
-      track: Workshop
-      url: https://s2027.siggraph.org/program/technical-workshops/
-    - deadline: '2027-02-23 23:59:59'
-      track: Courses
-      url: https://s2027.siggraph.org/program/courses/
-    - deadline: '2027-02-23 23:59:59'
-      track: Real-Time Live!
-      url: https://s2027.siggraph.org/program/real-time-live/
-    - deadline: '2027-02-23 23:59:59'
-      track: Spatial Storytelling
-      url: https://s2027.siggraph.org/program/spatial-storytelling/
-    - deadline: '2027-02-23 23:59:59'
-      track: Immersive Pavilion
-      url: https://s2027.siggraph.org/program/immersive-pavilion/
-    - deadline: '2027-02-23 23:59:59'
       track: Emerging Technologies
       url: https://s2027.siggraph.org/program/emerging-technologies/
     timezone: AoE
-    date: 2027-08-08 to 2027-08-12
-    place: Anaheim, California, USA (Anaheim Convention Center)
+    date: 8–12 August 2027
+    place: Anaheim, California, USA
   isens:
     tier: 3
     tags:

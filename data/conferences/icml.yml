@@ -8,11 +8,11 @@
   confs:
   - year: 2027
     id: icml27
-    link: https://icml.cc/Conferences/2027
+    link: https://icml.cc/Conferences/2027/CallForPapers
     timeline:
     - abstract_deadline: '2027-01-14 23:59:59'
       deadline: '2027-01-22 23:59:59'
-      url: https://icml.cc/Conferences/2027/CallForPapers
+      url: https://icml.cc/Conferences/2027/Dates
     timezone: AoE
     date: July 31 – August 6, 2027
     place: Riocentro, Rio de Janeiro, Brazil

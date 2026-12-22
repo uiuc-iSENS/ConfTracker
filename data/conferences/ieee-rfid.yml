@@ -16,7 +16,6 @@
       comment: Option B (JRFID special issue)
       track: Journal
     - deadline: '2027-04-08 23:59:59'
-      comment: Poster abstracts
       track: Poster
     - deadline: '2026-12-10 23:59:59'
       comment: Workshop proposals
