@@ -36,8 +36,7 @@
       track: Panels
       url: https://s2027.siggraph.org/program/panels/
     - deadline: '2027-02-23 23:59:59'
-      comment: Courses
-      track: Tutorial
+      track: Courses
       url: https://s2027.siggraph.org/program/courses/
     - deadline: '2027-02-23 23:59:59'
       track: Educator's Forum
@@ -49,8 +48,7 @@
       track: Spatial Storytelling
       url: https://s2027.siggraph.org/program/spatial-storytelling/
     - deadline: '2027-02-23 23:59:59'
-      comment: Immersive Pavilion
-      track: Demo
+      track: Immersive Pavilion
       url: https://s2027.siggraph.org/program/immersive-pavilion/
     - deadline: '2027-02-23 23:59:59'
       comment: Emerging Technologies
@@ -63,14 +61,16 @@
       track: Computer Animation Festival
       url: https://s2027.siggraph.org/program/computer-animation-festival/
     - deadline: '2027-02-23 23:59:59'
-      track: Courses
-      url: https://s2027.siggraph.org/program/courses/
-    - deadline: '2027-02-23 23:59:59'
-      track: Immersive Pavilion
-      url: https://s2027.siggraph.org/program/immersive-pavilion/
-    - deadline: '2027-02-23 23:59:59'
       track: Emerging Technologies
       url: https://s2027.siggraph.org/program/emerging-technologies/
+    - deadline: '2027-02-23 23:59:59'
+      comment: Courses
+      track: Tutorial
+      url: https://s2027.siggraph.org/program/courses/
+    - deadline: '2027-02-23 23:59:59'
+      comment: Immersive Pavilion
+      track: Demo
+      url: https://s2027.siggraph.org/program/immersive-pavilion/
     - deadline: '2027-02-23 23:59:59'
       comment: Real-Time Live!
       track: Demo

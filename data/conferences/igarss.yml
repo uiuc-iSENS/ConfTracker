@@ -11,7 +11,7 @@
     link: https://2027.ieeeigarss.org/
     timeline:
     - deadline: '2027-01-11 23:59:59'
-      comment: Papers/abstracts/RPA requests
+      comment: Papers, abstracts, RPA requests
       url: https://2027.ieeeigarss.org/papers.php
     - deadline: '2026-11-03 23:59:59'
       comment: Tutorial proposals
@@ -21,8 +21,8 @@
       comment: Student Paper Competition
       track: Student Paper
     timezone: AoE
-    date: 11-16 July 2027
-    place: Reykjavík, Iceland (Harpa Concert Hall & Conference Centre)
+    date: 11 - 16 July 2027
+    place: Reykjavík, Iceland
   isens:
     tier: 3
     tags:
