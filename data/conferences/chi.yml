@@ -27,11 +27,11 @@
       track: Panel
       url: https://chi2027.acm.org/authors/panels/
     - deadline: '2026-10-01 23:59:59'
-      comment: Workshop organizer proposals
+      comment: Workshop proposals
       track: Workshop
       url: https://chi2027.acm.org/authors/workshops/
     - deadline: '2026-10-01 23:59:59'
-      comment: Organizer proposals
+      comment: Meet-up proposals
       track: Meet-Up
       url: https://chi2027.acm.org/authors/meet-ups/
     - deadline: '2027-01-21 23:59:59'
@@ -49,7 +49,7 @@
       track: Competition
       url: https://chi2027.acm.org/digital-experience-competition/
     - deadline: '2027-02-11 23:59:59'
-      comment: Participant papers (approx.)
+      comment: Participant submissions (approx.)
       track: Workshop
       url: https://chi2027.acm.org/authors/workshops/accepted-workshops/
     - deadline: '2027-01-21 23:59:59'

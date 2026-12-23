@@ -21,7 +21,7 @@
       comment: 2nd deadline
       url: https://sensys27nov.hotcrp.com/
     - deadline: '2026-12-01 23:59:59'
-      comment: Artifact submission
+      comment: Artifact evaluation
       track: Artifact
       url: https://sensys27ae.hotcrp.com/
     timezone: AoE
