@@ -14,11 +14,11 @@
       comment: Papers
       url: https://chi2027.acm.org/authors/papers/
     - deadline: '2026-10-01 23:59:59'
-      comment: Workshop proposals
+      comment: Workshop organizer proposals
       track: Workshop
       url: https://chi2027.acm.org/authors/workshops/
     - deadline: '2026-10-01 23:59:59'
-      comment: Meet-Up proposals
+      comment: Meet-up organizer proposals
       track: Meet-Up
       url: https://chi2027.acm.org/authors/meet-ups/
     - deadline: '2026-11-19 23:59:59'

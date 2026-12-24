@@ -11,18 +11,18 @@
     link: https://radarconf2027.org/
     timeline:
     - deadline: '2026-11-30 23:59:59'
-      comment: Extended hard deadline
+      comment: Hard deadline (extended)
       url: https://radarconf2027.org/call-for-papers/
     - deadline: '2026-10-31 23:59:59'
-      comment: Special session proposals
+      comment: Proposal
       track: Special Session
       url: https://radarconf2027.org/call-for-special-sessions/
     - deadline: '2026-10-31 23:59:59'
-      comment: Workshop proposals
+      comment: Workshop proposal
       track: Workshop
       url: https://radarconf2027.org/call-for-workshop/
     - deadline: '2026-10-31 23:59:59'
-      comment: Tutorial proposals
+      comment: Tutorial proposal
       track: Tutorial
       url: https://radarconf2027.org/call-for-tutorials/
     - deadline: '2026-12-31 23:59:59'

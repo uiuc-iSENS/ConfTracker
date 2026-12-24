@@ -10,19 +10,16 @@
     id: icra27
     link: https://2027.ieee-icra.org/
     timeline:
-    - deadline: '2026-09-15 23:59:59'
-      comment: Main paper deadline
-    - abstract_deadline: '2026-09-01 23:59:59'
-      deadline: '2026-11-01 23:59:59'
-      comment: Workshop/Tutorial proposals
-      track: Workshop
+    - deadline: '2026-09-16 23:59:00'
+      comment: Extended deadline
+      url: https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/
     - deadline: '2026-12-31 23:59:59'
       comment: RAS journal paper transfer
-      track: Journal Transfer
+      track: Journal transfer
       url: https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/
-    timezone: UTC-7
+    timezone: UTC-8
     date: May 24-28, 2027
-    place: TBD
+    place: Seoul, Republic of Korea
   isens:
     tier: 3
     tags:
