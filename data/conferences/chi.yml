@@ -14,11 +14,11 @@
       comment: Papers
       url: https://chi2027.acm.org/authors/papers/
     - deadline: '2026-10-01 23:59:59'
-      comment: Workshop organizer proposals
+      comment: Workshop proposals
       track: Workshop
       url: https://chi2027.acm.org/authors/workshops/
     - deadline: '2026-10-01 23:59:59'
-      comment: Meet-Up organizer proposals
+      comment: Meet-Up proposals
       track: Meet-Up
       url: https://chi2027.acm.org/authors/meet-ups/
     - deadline: '2026-11-19 23:59:59'
@@ -58,8 +58,8 @@
       track: Doctoral
       url: https://chi2027.acm.org/authors/student-mentoring-program-dissertation-research-roundtable/
     timezone: AoE
-    date: 10–14 May, 2027
-    place: Pittsburgh, USA (David L. Lawrence Convention Center)
+    date: May 10-14, 2027
+    place: Pittsburgh, USA
   isens:
     tier: 2
     tags:

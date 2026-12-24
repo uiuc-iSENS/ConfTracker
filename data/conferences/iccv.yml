@@ -17,7 +17,6 @@
       track: Workshop
       url: https://iccv.thecvf.com/Conferences/2027/CallForWorkshops
     - deadline: '2027-07-15 23:59:59'
-      comment: Demo submissions
       track: Demo
       url: https://iccv.thecvf.com/Conferences/2027/CallForDemos
     timezone: AoE
