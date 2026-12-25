@@ -9,8 +9,11 @@
   confs:
   - year: 2027
     id: infocom27
-    link: https://www.ieee-infocom.org/
+    link: https://infocom2027.ieee-infocom.org/
     timeline:
+    - abstract_deadline: '2026-07-24 23:59:59'
+      deadline: '2026-07-31 23:59:59'
+      url: https://infocom2027.ieee-infocom.org/call-papers
     - deadline: '2027-01-08 23:59:59'
       comment: Two-page poster paper
       track: Poster
@@ -23,9 +26,9 @@
       comment: Two-page demo or poster
       track: Demo/Poster
       url: https://www.ieee-infocom.org/authors/call-demos-and-posters
-    timezone: UTC-5
-    date: May 24-27, 2027
-    place: TBD
+    timezone: AoE
+    date: 24 - 27 May 2027
+    place: Honolulu, HI, USA
   isens:
     tier: 2
     tags:

@@ -16,7 +16,7 @@
     - deadline: '2027-01-15 23:59:59'
       comment: Posters and Demos
       track: Poster
-      url: https://edas.info/N35834
+      url: https://ieee-dyspan.org/authors/call-posters-and-demos
     - deadline: '2026-12-31 23:59:59'
       comment: Workshop/tutorial proposals (extended)
       track: Workshop
@@ -30,8 +30,8 @@
       track: Panel
       url: https://ieee-dyspan.org/authors/call-panel-proposals
     timezone: AoE
-    date: 17 - 20 May 2027
-    place: Ottawa, Canada
+    date: May 17-20, 2027
+    place: Brookstreet Hotel, Kanata (Ottawa), ON, Canada
   isens:
     tier: 3
     tags:
