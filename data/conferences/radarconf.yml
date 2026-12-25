@@ -14,15 +14,15 @@
       comment: Hard deadline (extended)
       url: https://radarconf2027.org/call-for-papers/
     - deadline: '2026-10-31 23:59:59'
-      comment: Proposal
+      comment: Special session proposals
       track: Special Session
       url: https://radarconf2027.org/call-for-special-sessions/
     - deadline: '2026-10-31 23:59:59'
-      comment: Workshop proposal
+      comment: Workshop proposals
       track: Workshop
       url: https://radarconf2027.org/call-for-workshop/
     - deadline: '2026-10-31 23:59:59'
-      comment: Tutorial proposal
+      comment: Tutorial proposals
       track: Tutorial
       url: https://radarconf2027.org/call-for-tutorials/
     - deadline: '2026-12-31 23:59:59'
