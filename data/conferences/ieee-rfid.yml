@@ -11,11 +11,12 @@
     link: https://2027.ieee-rfid.org/
     timeline:
     - deadline: '2027-01-14 23:59:59'
-      comment: Option A (conference paper)
-      url: https://2027.ieee-rfid.org/authors/
+      comment: Option A regular paper
+      url: https://edas.info/N35784
     - deadline: '2026-12-21 23:59:59'
-      comment: Option B (JRFID journal)
-      url: https://2027.ieee-rfid.org/authors/
+      comment: Option B (IEEE JRFID)
+      track: Journal
+      url: https://ieee.submission.researchexchange.com/submission/dashboard
     - deadline: '2027-04-08 23:59:59'
       comment: Poster abstracts
       track: Poster
