@@ -63,7 +63,7 @@
       track: Computer Animation Festival
       url: https://s2027.siggraph.org/program/computer-animation-festival/
     - deadline: '2027-02-02 22:00:00'
-      comment: Technical Workshop proposals
+      comment: Workshop proposals
       track: Workshop
       url: https://s2027.siggraph.org/program/technical-workshops/
     - deadline: '2027-04-13 22:00:00'
@@ -88,8 +88,8 @@
       track: Demo
       url: https://s2027.siggraph.org/program/spatial-storytelling/
     timezone: AoE
-    date: 8-12 August 2027
-    place: Anaheim, California, USA
+    date: 8–12 August 2027
+    place: Anaheim, California, USA (Anaheim Convention Center)
   isens:
     tier: 3
     tags:

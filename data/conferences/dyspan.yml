@@ -14,8 +14,8 @@
       comment: Extended, firm deadline
       url: https://ieee-dyspan.org/call-papers
     - deadline: '2027-01-15 23:59:59'
-      comment: Posters and Demos
-      track: Poster
+      comment: Poster and Demo abstracts
+      track: Poster/Demo
       url: https://ieee-dyspan.org/authors/call-posters-and-demos
     - deadline: '2026-12-31 23:59:59'
       comment: Workshop/tutorial proposals (extended)
@@ -31,7 +31,7 @@
       url: https://ieee-dyspan.org/authors/call-panel-proposals
     timezone: AoE
     date: May 17-20, 2027
-    place: Brookstreet Hotel, Kanata (Ottawa), ON, Canada
+    place: Ottawa (Kanata), Canada
   isens:
     tier: 3
     tags:

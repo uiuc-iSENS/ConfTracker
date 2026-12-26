@@ -12,10 +12,10 @@
     timeline:
     - abstract_deadline: '2026-12-17 23:59:59'
       deadline: '2026-12-17 23:59:59'
-      comment: Winter round (extended)
+      comment: Winter deadline (extended)
     - abstract_deadline: '2027-03-18 23:59:59'
       deadline: '2027-03-25 23:59:59'
-      comment: Spring round
+      comment: Spring deadline
     timezone: AoE
     date: 27-30 September 2027
     place: Thessaloniki, Greece
