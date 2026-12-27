@@ -8,7 +8,7 @@
   confs:
   - year: 2027
     id: acc27
-    link: https://a2c2.org/event/conference/2027-american-control-conference
+    link: https://acc2027.a2c2.org/
     timeline:
     - deadline: '2027-01-15 23:59:59'
       comment: Workshop on Opportunity Matching
@@ -18,7 +18,7 @@
       comment: Tutorial papers
       track: Tutorial
     timezone: AoE
-    date: 2027-07-06 to 2027-07-09
+    date: July 6-9, 2027
     place: Philadelphia, PA, USA
   isens:
     tier: 3
