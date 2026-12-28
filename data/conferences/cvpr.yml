@@ -12,9 +12,21 @@
     timeline:
     - abstract_deadline: '2026-11-10 23:59:59'
       deadline: '2026-11-16 23:59:59'
-      url: https://openreview.net/group?id=thecvf.com/CVPR/2027/Conference
+      url: https://cvpr.thecvf.com/Conferences/2027/CallForPapers
+    - deadline: '2026-11-04 23:59:59'
+      comment: Workshop proposals
+      track: Workshop
+      url: https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops
+    - deadline: '2027-01-12 07:59:00'
+      comment: Tutorial proposals (UTC time)
+      track: Tutorial
+      url: https://cvpr.thecvf.com/Conferences/2027/CallForTutorials
+    - deadline: '2027-03-31 23:59:59'
+      comment: AI Art submissions
+      track: Art
+      url: https://cvpr.thecvf.com/Conferences/2027/CallForArt
     timezone: AoE
-    date: TBD
+    date: June 20-24, 2027
     place: TBD
   isens:
     tier: 3
