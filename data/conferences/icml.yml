@@ -17,9 +17,12 @@
       comment: Workshop proposals
       track: Workshop
       url: https://icml.cc/Conferences/2027/CallForWorkshops
+    - deadline: '2027-04-30 23:59:59'
+      comment: Workshop contributions (suggested)
+      track: Workshop
     timezone: AoE
     date: July 31 – August 6, 2027
-    place: Riocentro, Rio de Janeiro, Brazil
+    place: Rio de Janeiro, Brazil
   isens:
     tier: 3
     tags:
