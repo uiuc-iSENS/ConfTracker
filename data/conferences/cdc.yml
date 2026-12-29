@@ -38,24 +38,24 @@
     link: https://cdc2027.ieeecss.org/
     timeline:
     - deadline: '2027-03-31 23:59:59'
-      comment: Initial Submissions (CDC only)
+      comment: CDC only
     - deadline: '2027-03-17 23:59:59'
-      comment: L-CSS + CDC joint submission
+      comment: L-CSS + CDC
     - deadline: '2027-03-24 23:59:59'
-      comment: Invited Session Proposals
+      comment: Invited session proposals
       track: Invited Session
     - deadline: '2027-04-30 23:59:59'
-      comment: Tutorial Session Proposals
+      comment: Tutorial session proposals
       track: Tutorial
     - deadline: '2027-04-30 23:59:59'
-      comment: Workshop Proposals
+      comment: Workshop proposals
       track: Workshop
     - deadline: '2027-03-17 23:59:59'
       comment: L-CSS with CDC option
       track: L-CSS + CDC
     timezone: AoE
-    date: December 14 - 17, 2027
-    place: Lisboa, Portugal
+    date: December 14-17, 2027
+    place: Lisbon, Portugal
   isens:
     tier: 3
     tags:
