@@ -12,9 +12,9 @@
     timeline:
     - abstract_deadline: '2027-03-04 23:59:59'
       deadline: '2027-03-11 23:59:59'
-      url: https://iccv.thecvf.com/Conferences/2027/CallForPapers
+      url: https://openreview.net/group?id=thecvf.com/ICCV/2027/Conference
     - deadline: '2027-02-17 23:59:59'
-      comment: Workshop proposal submission
+      comment: Workshop proposals
       track: Workshop
       url: https://iccv.thecvf.com/Conferences/2027/CallForWorkshops
     - deadline: '2027-07-15 23:59:59'

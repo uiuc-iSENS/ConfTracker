@@ -11,11 +11,9 @@
     link: https://2027.ieee-icra.org/
     timeline:
     - deadline: '2026-09-15 23:59:59'
-    - deadline: '2026-09-01 23:59:59'
-      comment: Workshop/Tutorial pre-proposal
-      track: Workshop
-    - deadline: '2026-11-01 23:59:59'
-      comment: Workshop/Tutorial full proposal
+    - abstract_deadline: '2026-09-01 23:59:59'
+      deadline: '2026-11-01 23:59:59'
+      comment: Workshop/Tutorial proposals
       track: Workshop
     - deadline: '2026-12-31 23:59:59'
       comment: RAS journal paper transfer
