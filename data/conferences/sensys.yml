@@ -12,12 +12,12 @@
     id: sensys27
     link: https://sensys.acm.org/2027/
     timeline:
-    - abstract_deadline: '2026-05-29 23:59:00'
-      deadline: '2026-06-05 23:59:00'
+    - abstract_deadline: '2026-05-29 23:59:59'
+      deadline: '2026-06-05 23:59:59'
       comment: 1st deadline
       url: https://sensys27.hotcrp.com/
-    - abstract_deadline: '2026-10-29 23:59:00'
-      deadline: '2026-11-05 23:59:00'
+    - abstract_deadline: '2026-10-29 23:59:59'
+      deadline: '2026-11-05 23:59:59'
       comment: 2nd deadline
       url: https://sensys27nov.hotcrp.com/
     - deadline: '2026-12-01 23:59:59'

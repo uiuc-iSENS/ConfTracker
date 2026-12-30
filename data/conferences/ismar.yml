@@ -39,7 +39,7 @@
     place: Bari, Italy
   - year: 2027
     id: ismar27
-    link: https://www.ieeeismar.net/2027/
+    link: https://www.ieeeismar.net/2027
     timeline:
     - abstract_deadline: '2027-03-08 23:59:59'
       deadline: '2027-03-15 23:59:59'

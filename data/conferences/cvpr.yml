@@ -8,15 +8,10 @@
   confs:
   - year: 2027
     id: cvpr27
-    link: https://cvpr.thecvf.com/Conferences/2027
+    link: https://cvpr.thecvf.com/Conferences/2027/CallForPapers
     timeline:
     - abstract_deadline: '2026-11-10 23:59:59'
       deadline: '2026-11-16 23:59:59'
-      url: https://cvpr.thecvf.com/Conferences/2027/CallForPapers
-    - deadline: '2026-11-04 23:59:59'
-      comment: Workshop proposals
-      track: Workshop
-      url: https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops
     - deadline: '2027-01-11 19:59:00'
       comment: Tutorial proposals
       track: Tutorial
@@ -26,7 +21,7 @@
       track: Art
       url: https://cvpr.thecvf.com/Conferences/2027/CallForArt
     timezone: AoE
-    date: June 20-24, 2027
+    date: TBD
     place: TBD
   isens:
     tier: 3

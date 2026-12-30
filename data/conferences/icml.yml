@@ -8,11 +8,10 @@
   confs:
   - year: 2027
     id: icml27
-    link: https://icml.cc/Conferences/2027
+    link: https://icml.cc/Conferences/2027/CallForPapers
     timeline:
     - abstract_deadline: '2027-01-14 23:59:59'
       deadline: '2027-01-22 23:59:59'
-      url: https://icml.cc/Conferences/2027/CallForPapers
     - deadline: '2027-01-29 23:59:59'
       comment: Workshop proposals
       track: Workshop
@@ -22,7 +21,7 @@
       track: Workshop
     timezone: AoE
     date: July 31 – August 6, 2027
-    place: Rio de Janeiro, Brazil
+    place: Riocentro, Rio de Janeiro, Brazil
   isens:
     tier: 3
     tags:

@@ -9,14 +9,14 @@
   confs:
   - year: 2027
     id: mobicom27
-    link: https://www.sigmobile.org/mobicom/2027/
+    link: https://www.sigmobile.org/mobicom/2027/cfp.html
     timeline:
     - abstract_deadline: '2026-08-26 23:59:00'
       deadline: '2026-09-02 23:59:00'
-      comment: Summer deadlines
+      comment: Summer deadline
     timezone: AoE
     date: Oct 18-22, 2027
-    place: Athens, Greece
+    place: TBD
   isens:
     tier: 1
     tags:

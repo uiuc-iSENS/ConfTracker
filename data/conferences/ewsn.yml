@@ -10,14 +10,16 @@
     id: ewsn27
     link: https://ewsn.org/2027
     timeline:
-    - abstract_deadline: '2026-12-17 23:59:00'
-      deadline: '2026-12-17 23:59:00'
-      comment: Winter round (extended)
-    - abstract_deadline: '2027-03-18 23:59:00'
-      deadline: '2027-03-25 23:59:00'
-      comment: Spring round
+    - abstract_deadline: '2026-12-17 23:59:59'
+      deadline: '2026-12-17 23:59:59'
+      comment: Winter deadline (extended)
+      url: https://ewsn.org/call-for-papers
+    - abstract_deadline: '2027-03-18 23:59:59'
+      deadline: '2027-03-25 23:59:59'
+      comment: Spring deadline
+      url: https://ewsn.org/call-for-papers
     timezone: AoE
-    date: September 27-30, 2027
+    date: 27-30 September 2027
     place: Thessaloniki, Greece
   isens:
     tier: 2
