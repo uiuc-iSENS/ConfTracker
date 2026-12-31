@@ -12,6 +12,7 @@
     timeline:
     - deadline: '2027-01-03 23:59:59'
       comment: Extended, firm deadline
+      url: https://ieee-dyspan.org/call-papers
     - deadline: '2027-01-15 23:59:59'
       comment: Posters and Demos
       track: Poster

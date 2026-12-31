@@ -8,15 +8,15 @@
   confs:
   - year: 2027
     id: percom27
-    link: https://percom.org/
+    link: https://percom.org/call-for-papers/
     timeline:
     - abstract_deadline: '2026-09-11 23:59:59'
       deadline: '2026-09-18 23:59:59'
       comment: Extended
       url: https://percom.org/call-for-papers/
     - deadline: '2026-12-02 23:59:00'
-      comment: Extended
-      track: Work-in-Progress
+      comment: Work-in-Progress (extended)
+      track: WiP
       url: https://percom.org/call-for-wip-papers/
     - deadline: '2026-11-30 23:59:00'
       comment: Workshop papers (extended)
@@ -30,7 +30,7 @@
       track: PhD Forum
       url: https://percom.org/call-for-phd-forum-contributions/
     - deadline: '2027-01-15 23:59:59'
-      track: Artifacts
+      track: Artifact
       url: https://percom.org/call-for-artifacts/
     timezone: AoE
     date: TBD
