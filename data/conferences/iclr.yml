@@ -18,12 +18,11 @@
       track: Workshop
       url: https://iclr.cc/Conferences/2027/CallForWorkshops
     - deadline: '2027-02-01 23:59:59'
-      comment: Workshop contributions (suggested)
+      comment: Suggested workshop paper deadline
       track: Workshop
-      url: https://iclr.cc/Conferences/2027/CallForWorkshops
     timezone: AoE
     date: April 26-30, 2027
-    place: Moscone Center, San Francisco CA USA
+    place: San Francisco, USA
   isens:
     tier: 3
     tags:

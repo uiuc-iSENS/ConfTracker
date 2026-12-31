@@ -10,9 +10,9 @@
     id: icra27
     link: https://2027.ieee-icra.org/
     timeline:
-    - deadline: '2026-09-16 23:59:00'
+    - deadline: '2026-09-16 23:59:59'
       comment: Extended deadline
-      url: https://ras.papercept.net/conferences/scripts/start.pl
+      url: https://2027.ieee-icra.org/contribute/call-for-icra-2027-papers-now-accepting-submissions/
     - deadline: '2026-12-31 23:59:59'
       comment: RAS journal paper transfer
       track: Journal transfer

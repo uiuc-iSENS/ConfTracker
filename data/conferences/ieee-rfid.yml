@@ -11,9 +11,9 @@
     link: https://2027.ieee-rfid.org/authors/
     timeline:
     - deadline: '2027-01-14 23:59:59'
-      comment: Option A (conference paper)
+      comment: Option A (regular conference paper)
     - deadline: '2026-12-21 23:59:59'
-      comment: Option B (JRFID journal)
+      comment: Option B (JRFID journal paper)
     - deadline: '2027-04-08 23:59:59'
       comment: Poster abstracts
       track: Poster
