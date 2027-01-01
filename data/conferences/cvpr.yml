@@ -12,6 +12,7 @@
     timeline:
     - abstract_deadline: '2026-11-10 23:59:59'
       deadline: '2026-11-16 23:59:59'
+      url: https://openreview.net/group?id=thecvf.com/CVPR/2027/Conference
     - deadline: '2027-01-11 19:59:00'
       comment: Tutorial proposals
       track: Tutorial
