@@ -8,13 +8,13 @@
   confs:
   - year: 2027
     id: nines27
-    link: https://nines-conference.org/cfp.html
+    link: https://2027.nines-conference.org/
     timeline:
     - deadline: '2026-08-06 23:59:59'
-      url: https://nines27.hotcrp.com/
+      url: https://2027.nines-conference.org/cfp.html
     timezone: AoE
     date: February 16, 2027
-    place: Online (global, decentralized)
+    place: TBD
   isens:
     tier: 2
     tags:
